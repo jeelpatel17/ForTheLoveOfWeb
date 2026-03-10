@@ -1,0 +1,160 @@
+{
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "The Athletic"
+      },
+      "author": "Chris Vannini",
+      "title": "WWE’s Vince McMahon accused of sex trafficking, physical abuse in lawsuit - The Athletic",
+      "description": "In July 2022, McMahon announced his retirement from WWE, though he remained its largest shareholder.",
+      "url": "https://theathletic.com/5228509/2024/01/25/wwe-vince-mcmahon-lawsuit/",
+      "urlToImage": "https://cdn.theathletic.com/app/uploads/2021/01/07202017/GettyImages-139068021-scaled.jpg",
+      "publishedAt": "2024-01-26T10:18:23Z",
+      "content": "A woman has accused WWE co-founder Vince McMahon, the WWE and former company executive John Laurinaitis of sex trafficking, physical and emotional abuse, sexual assault and negligence in a lawsuit ob… [+5806 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Sheila Chiang",
+      "title": "Baidu's Ernie AI chatbot to power Samsung's new Galaxy S24 smartphones - CNBC",
+      "description": "Chinese tech giant Baidu will partner Samsung to integrate its Ernie chatbot capabilities into Galaxy S24 smartphones.",
+      "url": "https://www.cnbc.com/2024/01/26/baidus-ernie-ai-chatbot-to-power-samsungs-new-galaxy-s24-smartphones.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/107364873-1706251336811-gettyimages-1933268460-SKOREA_SAMSUNG_GALAXY_S24.jpeg?v=1706251364&w=1920&h=1080",
+      "publishedAt": "2024-01-26T09:17:46Z",
+      "content": "Baidu AI Cloud will be integrating its Ernie chatbot into Samsung's Galaxy S24 smartphones, allowing users to translate calls in real time, among other features.\r\nErnie is the Chinese tech giant's an… [+2350 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNBC"
+      },
+      "author": "Pia Singh",
+      "title": "Nasdaq 100 futures slide after Intel's guidance disappoints: Live updates - CNBC",
+      "description": "The three major averages ended Thursday with modest gains and are on pace for a positive week.",
+      "url": "https://www.cnbc.com/2024/01/25/stock-market-today-live-updates.html",
+      "urlToImage": "https://image.cnbcfm.com/api/v1/image/107363046-1706024203633-gettyimages-1953262132-ms2_3148_3sywuik5.jpeg?v=1706024283&w=1920&h=1080",
+      "publishedAt": "2024-01-26T09:04:00Z",
+      "content": "Stock futures fell Friday as traders weighed a slate of mostly disappointing quarterly reports, including one that sent chipmaker Intel down sharply. \r\nFutures linked to the tech-heavy Nasdaq-100 she… [+1744 chars]"
+    },
+    {
+      "source": {
+        "id": "techcrunch",
+        "name": "TechCrunch"
+      },
+      "author": "Natasha Lomas",
+      "title": "Apple’s answer to EU’s gatekeeper rules is new ‘core tech’ fee for apps - TechCrunch",
+      "description": "Apple has announced a raft of changes incoming to iOS in the European Union -- including a new fee for developers -- as the iPhone maker prepares to roll Apple has announced a raft of changes incoming to iOS in the European Union as the iPhone maker prepares …",
+      "url": "https://techcrunch.com/2024/01/25/apple-dma-changes/",
+      "urlToImage": "https://techcrunch.com/wp-content/uploads/2021/03/apple-app-store-ios-2021.jpg?w=1180",
+      "publishedAt": "2024-01-26T08:48:43Z",
+      "content": "Apple has announced a raft of changes incoming to iOS in the European Union — including a new fee for developers — as the iPhone maker prepares to roll out its response to the bloc’s ex ante competit… [+10623 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Sujata Rao and Julien Ponthus",
+      "title": "European Stocks Rise as Luxury Earnings Defy Gloom: Markets Wrap - Yahoo Finance",
+      "description": "(Bloomberg) -- European stocks rose on Friday, lifted by a raft of forecast-beating earnings and expectations that euro-area interest rates will start...",
+      "url": "https://finance.yahoo.com/news/china-stock-rally-risk-asia-225405892.html",
+      "urlToImage": "https://media.zenfs.com/en/bloomberg_markets_842/abd6bb2231040879ddc8825ba38873ad",
+      "publishedAt": "2024-01-26T08:30:48Z",
+      "content": "(Bloomberg) -- European stocks rose on Friday, lifted by a raft of forecast-beating earnings and expectations that euro-area interest rates will start falling from April.\r\nMost Read from Bloomberg\r\nT… [+4502 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Nintendo Life"
+      },
+      "author": "Liam Doolan",
+      "title": "Microsoft Lays Off 1900 Xbox, Bethesda And Activision Blizzard Employees - Nintendo Life",
+      "description": "It's been a rough start for the industry in 2024",
+      "url": "https://www.nintendolife.com/news/2024/01/microsoft-lays-off-1900-xbox-bethesda-and-activision-blizzard-employees",
+      "urlToImage": "https://images.nintendolife.com/463e828d12914/1280x720.jpg",
+      "publishedAt": "2024-01-26T07:00:00Z",
+      "content": "Some more industry news has broken this week, and this time it relates to Microsoft's Xbox division, which last year finalised its acquisition of Activision Blizzard and has in recent times reiterate… [+3430 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "[Removed]"
+      },
+      "author": null,
+      "title": "[Removed]",
+      "description": "[Removed]",
+      "url": "https://removed.com",
+      "urlToImage": null,
+      "publishedAt": "1970-01-01T00:00:00Z",
+      "content": "[Removed]"
+    },
+    {
+      "source": {
+        "id": "axios",
+        "name": "Axios"
+      },
+      "author": "Axios",
+      "title": "Trump lawyers ask judge to disqualify Fulton County DA from election case - Axios",
+      "description": null,
+      "url": "https://www.axios.com/2024/01/25/trump-fani-willis-fulton-county-election",
+      "urlToImage": null,
+      "publishedAt": "2024-01-26T06:14:51Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": "espn",
+        "name": "ESPN"
+      },
+      "author": null,
+      "title": "S.C. pulls out tight win over LSU in 'game of runs' - ESPN",
+      "description": null,
+      "url": "https://www.espn.com/womens-college-basketball/story/_/id/39390630/gamecocks-rally-late-tight-win-lsu-game-runs",
+      "urlToImage": null,
+      "publishedAt": "2024-01-26T05:42:00Z",
+      "content": null
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "The Athletic"
+      },
+      "author": "Jeff Howe and Steve Buckley",
+      "title": "Bill Belichick a long shot for Commanders and Seahawks, NFL’s 2 remaining head-coaching vacancies: Sources - The Athletic",
+      "description": "Time is becoming Belichick’s enemy as he pursues the record.",
+      "url": "https://theathletic.com/5228506/2024/01/25/bill-belichick-commanders-seahawks-vacancies/",
+      "urlToImage": "https://cdn.theathletic.com/app/uploads/2024/01/25182946/GettyImages-1737684753.jpg",
+      "publishedAt": "2024-01-26T05:26:18Z",
+      "content": "Former New England Patriots coach Bill Belichick is viewed as a long shot for the Washington Commanders and Seattle Seahawks coaching vacancies, league sources said, opening up the possibility the se… [+1426 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "NPR"
+      },
+      "author": null,
+      "title": "Voting begins in tiny Tuvalu in election that reverberates from China to Australia - NPR",
+      "description": "The elections come as China, the U.S. and others wrangle for influence in the South Pacific region. Tuvalu is one of 12 countries that have official diplomatic relations with Taiwan.",
+      "url": "https://www.npr.org/2024/01/25/1227066448/voting-begins-in-tiny-tuvalu-in-election-that-reverberates-from-china-to-austral",
+      "urlToImage": "https://media.npr.org/assets/img/2024/01/25/ap24025212922291_wide-7336391f160b185833ebac62a82726825e0d7cc0-s1400-c100.jpg",
+      "publishedAt": "2024-01-26T04:50:43Z",
+      "content": "Funafuti, the main island of the nation state of Tuvalu, is photographed from a Royal New Zealand airforce C130 aircraft as it approaches the tiny South Pacific nation.\r\nAlastair Grant/AP\r\nSYDNEY Vot… [+1938 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Atlanta Journal Constitution"
+      },
+      "author": "AJC Sports",
+      "title": "Vote: What do you think of the Falcons' hire of Raheem Morris -  The Atlanta Journal Constitution",
+      "description": "",
+      "url": "https://www.ajc.com/sports/atlanta-falcons/vote-what-do-you-think-of-the-falcons-hire-of-raheem-morris/UGSYWZA2IZHJVDSEDTTV6XNV4M/",
+      "urlToImage": "https://www.ajc.com/resizer/fU2CUWQD__XJbIqVhcGcXAFZSLA=/1200x630/cloudfront-us-east-1.images.arcpublishing.com/ajc/KUAE5SMDDVGLHOFYEMU3AHREOI.jpg",
+      "publishedAt": "2024-01-26T04:41:22Z",
+      "content": "Raheem Morris was offered and accepted the Falcons head coaching position on Thursday.\r\nIts the second go-around with the Falcons for Morris, who served as an assistant coach under Dan Quinn and was … [+221 chars]"
+    }
+  ]
+}

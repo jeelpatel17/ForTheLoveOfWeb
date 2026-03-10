@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sheryians Mini Projects🦁💡</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        height: 100vh;
+        position: relative;
+        /* cursor: none; */
+      }
+      #outerCircle {
+        height: 50px;
+        width: 50px;
+        position: absolute;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: rgb(220, 20, 60, 0.5);
+        transition: all 0.15s;
+        /* transition: transform 0.1s; */
+      }
+      #innerCircle {
+        height: 10px;
+        width: 10px;
+        position: absolute;
+        border-radius: 50%;
+        background-color: crimson;
+        transition: transform 0.1s;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="outerCircle">
+      <div id="innerCircle"></div>
+    </div>
+    <script>
+      let rec = document.querySelector("#outerCircle");
+      window.addEventListener("mousemove", (e) => {
+        rec.style.left = e.clientX - 25 + "px";
+        rec.style.top = e.clientY - 20 + "px";
+      });
+      window.addEventListener("mousedown", (e) => {
+        rec.style.transform = "scale(0.5,0.5)";
+      });
+      window.addEventListener("mouseup", (e) => {
+        rec.style.transform = "scale(1,1)";
+      });
+    </script>
+  </body>
+</html>
